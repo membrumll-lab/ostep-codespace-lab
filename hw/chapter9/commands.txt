@@ -1,0 +1,26 @@
+# Q1: Run the lottery scheduler with three different random seeds
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -j 3 -s 1 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -j 3 -s 2 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -j 3 -s 3 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 0 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 1 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 2 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 3 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 4 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 5 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 6 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 7 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 8 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 10:1,10:100 -s 9 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -s 0 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -s 1 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -s 2 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -s 3 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -s 4 -c
+python3 ext/ostep-homework/cpu-sched-lottery/lottery.py -l 100:100,100:100 -q 10 -s 0 -c
+
+# Q5: Run 30 lottery trials for each job length and calculate average fairness
+python3 hw/chapter9/data/q5_experiment.py
+
+# Q5: Generate the Lottery vs. Stride fairness graph
+hw/chapter9/data/venv/bin/python hw/chapter9/data/q5_plot.py

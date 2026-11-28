@@ -2,3 +2,4 @@ ext/
 *.o
 *.out
 a.out
+hw/chapter9/data/venv/
